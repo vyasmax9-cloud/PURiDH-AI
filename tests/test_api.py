@@ -3,9 +3,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-
 sys.path.insert(0, str(ROOT))
-
 os.environ.setdefault("PYTHONPATH", str(ROOT))
 
 from fastapi.testclient import TestClient
@@ -22,35 +20,34 @@ SAMPLE = {
     "Coolant_Temperature": 81.63
 }
 
-
 def test_health_endpoint():
     response = client.get("/health")
-
     assert response.status_code == 200
     assert response.json()["status"] == "healthy"
     assert response.json()["model_loaded"] is True
 
-
 def test_model_info_endpoint():
     response = client.get("/model-info")
-
     assert response.status_code == 200
-
 
 def test_single_prediction():
     response = client.post("/predict", json=SAMPLE)
-
     assert response.status_code == 200
 
     result = response.json()
 
-    assert "prediction" in result
-
+    assert "predicted_class" in result
+    assert result["predicted_class"] in [0, 1]
+    assert result["predicted_condition"] in ["Healthy", "Faulty"]
+    assert "class_probabilities" in result
+    assert "0" in result["class_probabilities"]
+    assert "1" in result["class_probabilities"]
+    assert "predicted_class_probability" in result
+    assert "processing_time_seconds" in result
 
 def test_batch_prediction():
     response = client.post(
         "/predict/batch",
         json={"records": [SAMPLE, SAMPLE]}
     )
-
     assert response.status_code == 200
