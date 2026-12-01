@@ -1,0 +1,52 @@
+{
+    "project": "PURIDH AI",
+    "model_name": "XGBoost",
+    "model_path": "/content/drive/MyDrive/PURIDH_AI/artifacts/best_model.pkl",
+    "validation_rows": 3907,
+    "features": [
+        "Engine_RPM",
+        "Lub_Oil_Pressure",
+        "Fuel_Pressure",
+        "Coolant_Pressure",
+        "Lub_Oil_Temperature",
+        "Coolant_Temperature"
+    ],
+    "requires_scaling": false,
+    "metrics": {
+        "accuracy": 0.6624008190427438,
+        "precision": 0.6954887218045113,
+        "recall": 0.8262281770198945,
+        "f1_score": 0.7552421599554648,
+        "balanced_accuracy": 0.6045960829697811,
+        "roc_auc": 0.693816686404774,
+        "prediction_time_seconds": 0.04549664900002881
+    },
+    "quality_thresholds": {
+        "minimum_accuracy": 0.6,
+        "minimum_precision": 0.6,
+        "minimum_recall": 0.6,
+        "minimum_f1_score": 0.6,
+        "minimum_balanced_accuracy": 0.55,
+        "minimum_roc_auc": 0.6
+    },
+    "technical_checks": {
+        "model_file_exists": true,
+        "feature_structure_valid": true,
+        "prediction_classes_valid": true,
+        "probabilities_valid": true,
+        "prediction_length_valid": true,
+        "prediction_repeatability": true
+    },
+    "performance_checks": {
+        "accuracy": true,
+        "precision": true,
+        "recall": true,
+        "f1_score": true,
+        "balanced_accuracy": true,
+        "roc_auc": true
+    },
+    "technical_validation_passed": true,
+    "performance_validation_passed": true,
+    "deployment_ready": true,
+    "deployment_status": "APPROVED"
+}

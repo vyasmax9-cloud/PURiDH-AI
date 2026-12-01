@@ -1,0 +1,4 @@
+Pipeline,Reported_Time_Seconds,Calculated_Speedup,Reported_Speedup,Calculated_Improvement_Percent,Reported_Improvement_Percent,Speedup_Matches
+Baseline_CSV,0.0197562901999845,1.0,1.0,0.0,0.0,True
+Cached_Parquet,0.00964703799998,2.047912550984609,2.047912550984597,51.16978996397022,51.16978996396993,True
+Parallel_Parquet,0.0146214449999888,1.3511858916816795,1.3511858916816748,25.990938318975136,25.99093831897488,True

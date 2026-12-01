@@ -1,0 +1,3 @@
+Workers,Execution_Time_Seconds,Calculated_Speedup,Reported_Speedup,Calculated_Efficiency_Percent,Reported_Efficiency_Percent
+1,0.017263966000011,1.0,1.0,100.0,100.0
+2,0.0173372253332975,0.9957744488014586,0.9957744488014564,49.78872244007293,49.78872244007282

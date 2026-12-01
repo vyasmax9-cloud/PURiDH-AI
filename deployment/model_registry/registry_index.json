@@ -1,0 +1,14 @@
+{
+    "project": "PURIDH AI",
+    "models": [
+        {
+            "model_name": "XGBoost",
+            "model_version": "1.0.0",
+            "model_path": "/content/drive/MyDrive/PURIDH_AI/deployment/model_registry/1.0.0/puridh_ai_model.pkl",
+            "manifest_path": "/content/drive/MyDrive/PURIDH_AI/deployment/model_registry/1.0.0/deployment_manifest.json",
+            "deployment_status": "APPROVED",
+            "model_sha256": "c37389d761ef3ab1a02bc5e145e15e7b4a92ea02adab6ab25a2e97c28fe5fb22"
+        }
+    ],
+    "latest_version": "1.0.0"
+}

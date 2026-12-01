@@ -1,0 +1,52 @@
+{
+    "project": "PURIDH AI",
+    "analysis_date": "2026-12-01T11:24:56.719707",
+    "model_metrics_found": {
+        "accuracy": 0.6624008190427438,
+        "precision": 0.6954887218045113,
+        "recall": 0.8262281770198945,
+        "f1_score": 0.7552421599554648,
+        "balanced_accuracy": 0.6045960829697811,
+        "roc_auc": 0.693816686404774
+    },
+    "benchmark_files_found": [
+        "reports/results/hpc_evidence_audit.json",
+        "reports/results/hpc_hardware_report.json",
+        "reports/results/hpc_model_benchmark.csv",
+        "reports/results/hpc_model_timing_audit.csv",
+        "reports/results/hpc_pipeline_comparison.csv",
+        "reports/results/hpc_pipeline_experiment.json",
+        "reports/results/hpc_pipeline_verified_results.csv",
+        "reports/results/hpc_resource_profile.json",
+        "reports/results/hpc_scaling_results.csv",
+        "reports/results/hpc_scaling_verified_results.csv"
+    ],
+    "mlops_evidence": {
+        "MLflow database": true,
+        "MLflow runs folder": true,
+        "Model package": true,
+        "Model manifest": true,
+        "Training source folder": true,
+        "Configuration folder": true
+    },
+    "application_evidence": {
+        "FastAPI source": true,
+        "Streamlit dashboard": true,
+        "API test report": true,
+        "API performance report": true
+    },
+    "monitoring_evidence": {
+        "Monitoring report": true,
+        "Integration report": true,
+        "Monitoring source folder": true,
+        "Testing folder": true
+    },
+    "gaps": [
+        {
+            "priority": "REVIEW",
+            "area": "Technical verification",
+            "action": "Inspect actual benchmark values, source code and experiment logs manually."
+        }
+    ],
+    "note": "This report checks saved evidence and file availability. It does not independently certify benchmark correctness, production readiness or model generalisation."
+}

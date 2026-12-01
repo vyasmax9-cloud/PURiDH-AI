@@ -1,0 +1,23 @@
+{
+    "project": "PURIDH AI",
+    "generated_at_utc": "2026-12-01T11:24:52.016358+00:00",
+    "items": {
+        "dataset": true,
+        "training_data": true,
+        "validation_data": true,
+        "test_data": true,
+        "registered_model": true,
+        "api_source": true,
+        "dashboard_source": true,
+        "model_validation_report": true,
+        "monitoring_report": true,
+        "api_benchmark_report": true,
+        "integration_report": true,
+        "word_report_generated": true,
+        "presentation_generated": true,
+        "readme_generated": true
+    },
+    "available_count": 14,
+    "total_count": 14,
+    "note": "This checklist checks file availability. It is not an institutional assessment or proof of production readiness."
+}

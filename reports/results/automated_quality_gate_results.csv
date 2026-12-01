@@ -1,0 +1,13 @@
+category,check,status
+Technical,model_file_exists,PASS
+Technical,feature_structure_valid,PASS
+Technical,prediction_classes_valid,PASS
+Technical,probabilities_valid,PASS
+Technical,prediction_length_valid,PASS
+Technical,prediction_repeatability,PASS
+Performance,accuracy,PASS
+Performance,precision,PASS
+Performance,recall,PASS
+Performance,f1_score,PASS
+Performance,balanced_accuracy,PASS
+Performance,roc_auc,PASS

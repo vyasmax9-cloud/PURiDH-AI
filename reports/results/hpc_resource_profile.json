@@ -1,0 +1,16 @@
+{
+    "project": "PURIDH AI",
+    "experiment": "Advanced HPC Resource Profiling",
+    "dataset_records": 11721,
+    "logical_cpu_cores": 2,
+    "physical_cpu_cores": 1,
+    "total_ram_gb": 12.67,
+    "worker_configurations": [
+        1,
+        2
+    ],
+    "repetitions_per_configuration": 3,
+    "best_measured_worker_count": 1,
+    "best_execution_time_seconds": 0.01726396600001105,
+    "scaling_results_file": "/content/drive/MyDrive/PURIDH_AI/reports/results/hpc_scaling_results.csv"
+}

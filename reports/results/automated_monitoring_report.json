@@ -1,0 +1,85 @@
+{
+    "project": "PURIDH AI",
+    "monitoring_timestamp_utc": "2026-12-01T11:24:34.625987+00:00",
+    "monitoring_type": "Offline held-out dataset monitoring",
+    "data_quality": {
+        "test_records": 3907,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "infinite_values": 0,
+        "invalid_target_values": 0,
+        "data_quality_status": "PASS"
+    },
+    "feature_distribution": [
+        {
+            "feature": "Engine_RPM",
+            "psi": 0.003822,
+            "drift_status": "LOW"
+        },
+        {
+            "feature": "Lub_Oil_Pressure",
+            "psi": 0.002486,
+            "drift_status": "LOW"
+        },
+        {
+            "feature": "Fuel_Pressure",
+            "psi": 0.001762,
+            "drift_status": "LOW"
+        },
+        {
+            "feature": "Coolant_Pressure",
+            "psi": 0.002122,
+            "drift_status": "LOW"
+        },
+        {
+            "feature": "Lub_Oil_Temperature",
+            "psi": 0.00477,
+            "drift_status": "LOW"
+        },
+        {
+            "feature": "Coolant_Temperature",
+            "psi": 0.002496,
+            "drift_status": "LOW"
+        }
+    ],
+    "model_performance": {
+        "accuracy": 0.6580496544663424,
+        "precision": 0.6945115636865723,
+        "recall": 0.8168899715793747,
+        "f1_score": 0.7507462686567165,
+        "balanced_accuracy": 0.6020045425763909,
+        "inference_time_seconds": 0.07572808999998415,
+        "average_inference_time_ms_per_record": 0.019382669567438993,
+        "roc_auc": 0.6885302757824107,
+        "average_fault_probability": 0.6340242624282837,
+        "average_prediction_confidence": 0.6908584833145142
+    },
+    "prediction_distribution": {
+        "healthy_predictions": 1010,
+        "faulty_predictions": 2897
+    },
+    "system_resources": {
+        "cpu_usage_percent": 23.1,
+        "system_memory_usage_percent": 15.4,
+        "system_memory_available_gb": 10.724010467529297,
+        "notebook_process_memory_mb": 947.6015625,
+        "logical_cpu_cores": 2
+    },
+    "api_performance": {
+        "api_report_available": true,
+        "tests_recorded": 4,
+        "average_success_rate_percent": 100.0,
+        "average_latency_ms": 86.06599999999999,
+        "maximum_p95_latency_ms": 203.69,
+        "average_throughput_requests_per_second": 50.552499999999995
+    },
+    "alerts": [
+        "No configured monitoring alerts were triggered."
+    ],
+    "interpretation": [
+        "PSI compares the training and held-out test feature distributions.",
+        "This is a split-based comparison, not evidence of temporal production drift.",
+        "CPU and memory values are a point-in-time system snapshot.",
+        "Model metrics are measured on the held-out test split."
+    ]
+}

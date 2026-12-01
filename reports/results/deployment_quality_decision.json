@@ -1,0 +1,15 @@
+{
+    "project": "PURIDH AI",
+    "model_name": "XGBoost",
+    "deployment_status": "APPROVED",
+    "deployment_ready": true,
+    "validation_metrics": {
+        "accuracy": 0.6624008190427438,
+        "precision": 0.6954887218045113,
+        "recall": 0.8262281770198945,
+        "f1_score": 0.7552421599554648,
+        "balanced_accuracy": 0.6045960829697811,
+        "roc_auc": 0.693816686404774,
+        "prediction_time_seconds": 0.04549664900002881
+    }
+}

@@ -1,0 +1,38 @@
+PYTEST STANDARD OUTPUT
+============================= test session starts ==============================
+collecting ... PURIDH AI model loaded successfully.
+Model: XGBoost
+Version: 1.0.0
+collected 8 items
+
+tests/test_api.py::test_health_endpoint PASSED
+tests/test_api.py::test_model_info_endpoint PASSED
+tests/test_api.py::test_single_prediction FAILED
+tests/test_api.py::test_batch_prediction PASSED
+tests/test_project_assets.py::test_model_package_exists PASSED
+tests/test_project_assets.py::test_model_package_structure PASSED
+tests/test_project_assets.py::test_dataset_structure PASSED
+tests/test_project_assets.py::test_dataset_target_values PASSED
+
+=================================== FAILURES ===================================
+____________________________ test_single_prediction ____________________________
+
+    def test_single_prediction():
+        response = client.post("/predict", json=SAMPLE)
+    
+        assert response.status_code == 200
+    
+        result = response.json()
+    
+>       assert "prediction" in result
+E       AssertionError: assert 'prediction' in {'project': 'PURIDH AI', 'model_name': 'XGBoost', 'model_version': '1.0.0', 'predicted_class': 1, 'predicted_condition': 'Faulty', 'class_probabilities': {'0': 0.39324164390563965, '1': 0.6067583560943604}, 'predicted_class_probability': 0.6067583560943604, 'processing_time_seconds': 0.005586022999978013, 'timestamp': '2026-12-01T11:31:56.610234+00:00'}
+
+tests/test_api.py:47: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_api.py::test_single_prediction - AssertionError: assert 'prediction' in {'project': 'PURIDH AI', 'model_name': 'XGBoost', 'model_version': '1.0.0', 'predicted_class': 1, 'predicted_condition': 'Faulty', 'class_probabilities': {'0': 0.39324164390563965, '1': 0.6067583560943604}, 'predicted_class_probability': 0.6067583560943604, 'processing_time_seconds': 0.005586022999978013, 'timestamp': '2026-12-01T11:31:56.610234+00:00'}
+========================= 1 failed, 7 passed in 4.07s ==========================
+
+PYTEST ERROR DETAILS
+No standard error.
+
+EXIT CODE: 1

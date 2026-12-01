@@ -1,0 +1,97 @@
+{
+    "project": "PURIDH AI",
+    "assessment_type": "Internal capstone readiness audit",
+    "audit_date": "2026-12-01T11:24:56.422184",
+    "score": 85.0,
+    "maximum_score": 100,
+    "percentage": 85.0,
+    "assessment": "STRONG - SOME IMPROVEMENTS RECOMMENDED",
+    "component_checks": {
+        "data_quality": true,
+        "data_analysis": true,
+        "model_training": true,
+        "model_validation": true,
+        "hpc_benchmarking": false,
+        "mlflow_tracking": true,
+        "api_development": true,
+        "api_testing": true,
+        "api_benchmarking": true,
+        "dashboard": true,
+        "monitoring": true,
+        "integration_testing": true,
+        "final_report": true,
+        "presentation": true,
+        "readme": true,
+        "final_zip": true
+    },
+    "criteria": [
+        {
+            "category": "Data science and dataset quality",
+            "marks_available": 15,
+            "checks_passed": 2,
+            "total_checks": 2,
+            "marks_awarded": 15.0,
+            "status": "PASS"
+        },
+        {
+            "category": "Machine learning and evaluation",
+            "marks_available": 20,
+            "checks_passed": 2,
+            "total_checks": 2,
+            "marks_awarded": 20.0,
+            "status": "PASS"
+        },
+        {
+            "category": "HPC and performance optimisation",
+            "marks_available": 15,
+            "checks_passed": 0,
+            "total_checks": 1,
+            "marks_awarded": 0.0,
+            "status": "NEEDS IMPROVEMENT"
+        },
+        {
+            "category": "MLOps and experiment tracking",
+            "marks_available": 15,
+            "checks_passed": 1,
+            "total_checks": 1,
+            "marks_awarded": 15.0,
+            "status": "PASS"
+        },
+        {
+            "category": "API and deployment",
+            "marks_available": 10,
+            "checks_passed": 2,
+            "total_checks": 2,
+            "marks_awarded": 10.0,
+            "status": "PASS"
+        },
+        {
+            "category": "Monitoring and validation",
+            "marks_available": 10,
+            "checks_passed": 2,
+            "total_checks": 2,
+            "marks_awarded": 10.0,
+            "status": "PASS"
+        },
+        {
+            "category": "Dashboard and visualisation",
+            "marks_available": 5,
+            "checks_passed": 1,
+            "total_checks": 1,
+            "marks_awarded": 5.0,
+            "status": "PASS"
+        },
+        {
+            "category": "Documentation and reproducibility",
+            "marks_available": 10,
+            "checks_passed": 4,
+            "total_checks": 4,
+            "marks_awarded": 10.0,
+            "status": "PASS"
+        }
+    ],
+    "recommendations": [
+        "Review or complete the missing component: hpc_benchmarking"
+    ],
+    "important_note": "This is an internal file-presence and readiness assessment. It is not an official IIT Bombay grade or a substitute for reviewing experimental correctness and actual code execution."
+}

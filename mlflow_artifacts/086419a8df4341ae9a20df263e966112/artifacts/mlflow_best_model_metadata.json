@@ -1,0 +1,18 @@
+{
+    "project": "PURIDH AI",
+    "selection_method": "Highest validation F1-score",
+    "best_model": "XGBoost",
+    "best_model_path": "/content/drive/MyDrive/PURIDH_AI/artifacts/best_model.pkl",
+    "validation_metrics": {
+        "accuracy": 0.6624008190427438,
+        "precision": 0.6954887218045113,
+        "recall": 0.8262281770198945,
+        "f1_score": 0.7552421599554648,
+        "balanced_accuracy": 0.6045960829697811,
+        "roc_auc": 0.693816686404774,
+        "training_time_seconds": 3.495655720999821
+    },
+    "experiment_name": "PURIDH_AI_MLOps_Experiments",
+    "tracking_uri": "sqlite:////content/drive/MyDrive/PURIDH_AI/mlflow.db",
+    "tracking_database": "/content/drive/MyDrive/PURIDH_AI/mlflow.db"
+}

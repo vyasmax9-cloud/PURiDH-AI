@@ -1,0 +1,22 @@
+{
+    "project": "PURIDH AI",
+    "experiment": "Final Threshold Performance Audit",
+    "test_rows": 3907,
+    "default_threshold": 0.5,
+    "optimised_threshold": 0.15,
+    "default_false_negatives": 451,
+    "optimised_false_negatives": 1,
+    "false_negatives_reduced": 450,
+    "false_negative_reduction_percent": 99.7783,
+    "recall_change": 0.18270401948842874,
+    "precision_change": -0.06371474072987238,
+    "f1_change": 0.02273786580762538,
+    "f2_change": 0.10586579530588913,
+    "false_positive_change": 556,
+    "detection_interpretation": "Optimised threshold reduced missed faulty engines.",
+    "recall_interpretation": "Fault detection recall improved.",
+    "precision_interpretation": "Precision decreased, indicating a potential increase in false alarms.",
+    "experimental_decision": "PROMISING: The optimised threshold reduced false negatives. Keep it as an experimental candidate for further validation.",
+    "production_model_modified": false,
+    "test_data_used_for_threshold_selection": false
+}

@@ -1,0 +1,23 @@
+{
+    "project": "PURIDH AI",
+    "experiment": "HPC Data Pipeline Benchmarking",
+    "dataset": "Existing Engine Training CSV",
+    "records_processed": 11721,
+    "features_processed": [
+        "Engine_RPM",
+        "Lub_Oil_Pressure",
+        "Fuel_Pressure",
+        "Coolant_Pressure",
+        "Lub_Oil_Temperature",
+        "Coolant_Temperature"
+    ],
+    "benchmark_repetitions": 5,
+    "parallel_workers": 2,
+    "methods": [
+        "Baseline CSV",
+        "Cached Parquet",
+        "Parallel Parquet"
+    ],
+    "output_equivalence_verified": true,
+    "original_csv_modified": false
+}

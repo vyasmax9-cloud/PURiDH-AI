@@ -1,0 +1,20 @@
+{
+    "required_files": {
+        "README.md": false,
+        "requirements.txt": true,
+        "api/main.py": true,
+        "dashboard/app.py": true,
+        "tests/test_api.py": true,
+        "tests/test_project_assets.py": true,
+        "pytest.ini": true,
+        ".github/workflows/ci.yml": true,
+        "data/raw/PURIDH_AI_Engine_Predictive_Maintenance.csv": true,
+        "deployment/model_registry/1.0.0/puridh_ai_model.pkl": true,
+        "deployment/model_registry/1.0.0/manifest.json": true
+    },
+    "missing_files": [
+        "README.md"
+    ],
+    "blocked_files_found": [],
+    "audit_status": "ACTION REQUIRED"
+}

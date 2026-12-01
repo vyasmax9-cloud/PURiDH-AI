@@ -1,0 +1,7 @@
+Feature,Mann_Whitney_U,P_Value,Significant_at_0.05
+Engine_RPM,59514847.5,0.0,True
+Lub_Oil_Pressure,41109037.0,1.5334003477511307e-18,True
+Fuel_Pressure,37347815.0,8.110537525621712e-78,True
+Coolant_Pressure,45117736.0,0.08015935581607676,False
+Lub_Oil_Temperature,50594692.0,1.2103013291368254e-58,True
+Coolant_Temperature,46918483.5,8.987500887174872e-11,True

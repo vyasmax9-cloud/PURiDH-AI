@@ -1,0 +1,14 @@
+{
+  "features": [
+    "Engine_RPM",
+    "Lub_Oil_Pressure",
+    "Fuel_Pressure",
+    "Coolant_Pressure",
+    "Lub_Oil_Temperature",
+    "Coolant_Temperature"
+  ],
+  "target": "Engine_Condition",
+  "training_rows": 11721,
+  "validation_rows": 3907,
+  "scaling_required": true
+}

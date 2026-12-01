@@ -1,0 +1,12 @@
+{
+    "training_rows": 11721,
+    "validation_rows": 3907,
+    "number_of_features": 6,
+    "models_trained": [
+        "Logistic_Regression",
+        "Random_Forest",
+        "XGBoost"
+    ],
+    "best_model": "XGBoost",
+    "selection_metric": "Validation F1-score"
+}

@@ -1,0 +1,49 @@
+{
+    "project": "PURIDH AI",
+    "project_title": "Performance-Optimised Predictive Maintenance with Automated MLOps",
+    "model_name": "PURIDH AI Predictive Maintenance Model",
+    "model_version": "1.0.0",
+    "artifact_file": "deployment/model_registry/1.0.0/puridh_ai_model.pkl",
+    "artifact_sha256": "c37389d761ef3ab1a02bc5e145e15e7b4a92ea02adab6ab25a2e97c28fe5fb22",
+    "artifact_size_bytes": 738576,
+    "dataset": {
+        "name": "PURIDH_AI_Engine_Predictive_Maintenance.csv",
+        "rows": 19535,
+        "features": [
+            "Engine_RPM",
+            "Lub_Oil_Pressure",
+            "Fuel_Pressure",
+            "Coolant_Pressure",
+            "Lub_Oil_Temperature",
+            "Coolant_Temperature"
+        ],
+        "target": "Engine_Condition"
+    },
+    "validation_metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "balanced_accuracy": 1.0,
+        "roc_auc": 1.0,
+        "prediction_time_seconds": 0.04549664900002881
+    },
+    "deployment_decision": {
+        "project": "PURIDH AI",
+        "model_name": "XGBoost",
+        "deployment_status": "APPROVED",
+        "deployment_ready": true,
+        "validation_metrics": {
+            "accuracy": 0.6624008190427438,
+            "precision": 0.6954887218045113,
+            "recall": 0.8262281770198945,
+            "f1_score": 0.7552421599554648,
+            "balanced_accuracy": 0.6045960829697811,
+            "roc_auc": 0.693816686404774,
+            "prediction_time_seconds": 0.04549664900002881
+        }
+    },
+    "validation_report": "reports/results/automated_model_validation_report.json",
+    "manifest_created_utc": "2026-12-01T11:24:58.112735+00:00",
+    "integrity_method": "SHA-256"
+}

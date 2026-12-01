@@ -1,0 +1,88 @@
+{
+    "project": "PURIDH AI",
+    "project_title": "PURIDH AI: Performance-Optimised Predictive Maintenance with Automated MLOps",
+    "validation_date": "2026-12-01T11:24:55.234808",
+    "required_files_passed": 6,
+    "required_files_total": 6,
+    "zip_integrity": "PASS",
+    "zip_path": "/content/drive/MyDrive/PURIDH_AI/reports/submission_package/PURIDH_AI_IIT_Capstone_Final_Submission.zip",
+    "zip_file_count": 13,
+    "packaged_files": [
+        "reports/final_submission/PURIDH_AI_IIT_Capstone_Report.docx",
+        "reports/final_submission/PURIDH_AI_IIT_Capstone_Presentation.pptx",
+        "reports/final_submission/PURIDH_AI_Technical_README.md",
+        "reports/final_submission/final_submission_checklist.json",
+        "reports/results/automated_model_validation_report.json",
+        "reports/results/automated_monitoring_report.json",
+        "reports/results/end_to_end_integration_report.json",
+        "reports/results/api_performance_report.json",
+        "reports/results/api_performance_summary.csv",
+        "reports/results/fastapi_test_report.json",
+        "api/main.py",
+        "dashboard/app.py",
+        "deployment/model_registry/1.0.0/puridh_ai_model.pkl"
+    ],
+    "file_checks": [
+        {
+            "file": "reports/final_submission/PURIDH_AI_IIT_Capstone_Report.docx",
+            "status": "PASS",
+            "required": true
+        },
+        {
+            "file": "reports/final_submission/PURIDH_AI_IIT_Capstone_Presentation.pptx",
+            "status": "PASS",
+            "required": true
+        },
+        {
+            "file": "reports/final_submission/PURIDH_AI_Technical_README.md",
+            "status": "PASS",
+            "required": true
+        },
+        {
+            "file": "api/main.py",
+            "status": "PASS",
+            "required": true
+        },
+        {
+            "file": "dashboard/app.py",
+            "status": "PASS",
+            "required": true
+        },
+        {
+            "file": "deployment/model_registry/1.0.0/puridh_ai_model.pkl",
+            "status": "PASS",
+            "required": true
+        },
+        {
+            "file": "reports/results/automated_model_validation_report.json",
+            "status": "AVAILABLE",
+            "required": false
+        },
+        {
+            "file": "reports/results/automated_monitoring_report.json",
+            "status": "AVAILABLE",
+            "required": false
+        },
+        {
+            "file": "reports/results/end_to_end_integration_report.json",
+            "status": "AVAILABLE",
+            "required": false
+        },
+        {
+            "file": "reports/results/api_performance_report.json",
+            "status": "AVAILABLE",
+            "required": false
+        },
+        {
+            "file": "reports/results/api_performance_summary.csv",
+            "status": "AVAILABLE",
+            "required": false
+        },
+        {
+            "file": "reports/results/fastapi_test_report.json",
+            "status": "AVAILABLE",
+            "required": false
+        }
+    ],
+    "submission_status": "READY FOR FINAL REVIEW"
+}

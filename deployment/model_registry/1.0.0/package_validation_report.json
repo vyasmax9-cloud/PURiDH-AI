@@ -1,0 +1,17 @@
+{
+    "project": "PURIDH AI",
+    "model_name": "XGBoost",
+    "model_version": "1.0.0",
+    "package_approved": true,
+    "package_checks": {
+        "model_package_exists": true,
+        "model_load_successful": true,
+        "prediction_successful": true,
+        "probability_validation": true,
+        "checksum_validation": true,
+        "manifest_exists": true,
+        "validation_evidence_exists": true
+    },
+    "model_checksum": "c37389d761ef3ab1a02bc5e145e15e7b4a92ea02adab6ab25a2e97c28fe5fb22",
+    "package_path": "/content/drive/MyDrive/PURIDH_AI/deployment/model_registry/1.0.0"
+}

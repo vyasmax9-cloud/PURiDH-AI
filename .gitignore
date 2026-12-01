@@ -1,0 +1,34 @@
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+node_modules/
+
+# Ignore generated model and database files by default
+*.pkl
+*.pickle
+*.joblib
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignore data folders by default, but include the
+# original project dataset required by the application
+data/*
+!data/raw/
+data/raw/*
+!data/raw/PURIDH_AI_Engine_Predictive_Maintenance.csv
+
+# Include the specifically approved model package
+!deployment/
+!deployment/model_registry/
+!deployment/model_registry/1.0.0/
+!deployment/model_registry/1.0.0/puridh_ai_model.pkl
+
+mlruns/
+.streamlit/secrets.toml

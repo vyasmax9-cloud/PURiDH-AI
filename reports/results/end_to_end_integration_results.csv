@@ -1,0 +1,32 @@
+test_name,status,details
+File check: PURIDH_AI_Engine_Predictive_Maintenance.csv,PASS,File exists
+File check: train.csv,PASS,File exists
+File check: validation.csv,PASS,File exists
+File check: test.csv,PASS,File exists
+File check: train_scaled.csv,PASS,File exists
+File check: validation_scaled.csv,PASS,File exists
+File check: test_scaled.csv,PASS,File exists
+Original dataset structure,PASS,"Rows: 19535, Columns: 7"
+Registered model loading,PASS,Model loaded successfully
+Registered model feature structure,PASS,"['Engine_RPM', 'Lub_Oil_Pressure', 'Fuel_Pressure', 'Coolant_Pressure', 'Lub_Oil_Temperature', 'Coolant_Temperature']"
+Registered scaler requirement,PASS,Selected model does not require scaling
+Local model prediction,PASS,Predictions generated: 10
+Local prediction probability validation,PASS,Probability outputs checked
+FastAPI health endpoint,PASS,HTTP status: 200
+FastAPI model information endpoint,PASS,HTTP status: 200
+FastAPI single prediction,PASS,HTTP 200; client response time: 33.40 ms
+FastAPI batch prediction,PASS,HTTP status: 200; records submitted: 3
+Report check: automated_model_validation_report.json,PASS,Report available
+JSON integrity: automated_model_validation_report.json,PASS,Valid JSON structure
+Report check: deployment_quality_decision.json,PASS,Report available
+JSON integrity: deployment_quality_decision.json,PASS,Valid JSON structure
+Report check: automated_monitoring_report.json,PASS,Report available
+JSON integrity: automated_monitoring_report.json,PASS,Valid JSON structure
+Report check: feature_drift_monitoring.csv,PASS,Report available
+Report check: api_performance_summary.csv,PASS,Report available
+Report check: api_performance_report.json,PASS,Report available
+JSON integrity: api_performance_report.json,PASS,Valid JSON structure
+Report check: fastapi_test_report.json,PASS,Report available
+JSON integrity: fastapi_test_report.json,PASS,Valid JSON structure
+Dashboard application file,PASS,/content/drive/MyDrive/PURIDH_AI/dashboard/app.py
+Streamlit dashboard health,PASS,HTTP status: 200

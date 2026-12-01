@@ -1,0 +1,167 @@
+{
+    "project": "PURIDH AI",
+    "test_timestamp_utc": "2026-12-01T11:24:36.422147+00:00",
+    "test_type": "End-to-end integration testing",
+    "total_checks": 31,
+    "passed": 31,
+    "failed": 0,
+    "warnings": 0,
+    "overall_status": "ALL CHECKS PASSED",
+    "test_results": [
+        {
+            "test_name": "File check: PURIDH_AI_Engine_Predictive_Maintenance.csv",
+            "status": "PASS",
+            "details": "File exists"
+        },
+        {
+            "test_name": "File check: train.csv",
+            "status": "PASS",
+            "details": "File exists"
+        },
+        {
+            "test_name": "File check: validation.csv",
+            "status": "PASS",
+            "details": "File exists"
+        },
+        {
+            "test_name": "File check: test.csv",
+            "status": "PASS",
+            "details": "File exists"
+        },
+        {
+            "test_name": "File check: train_scaled.csv",
+            "status": "PASS",
+            "details": "File exists"
+        },
+        {
+            "test_name": "File check: validation_scaled.csv",
+            "status": "PASS",
+            "details": "File exists"
+        },
+        {
+            "test_name": "File check: test_scaled.csv",
+            "status": "PASS",
+            "details": "File exists"
+        },
+        {
+            "test_name": "Original dataset structure",
+            "status": "PASS",
+            "details": "Rows: 19535, Columns: 7"
+        },
+        {
+            "test_name": "Registered model loading",
+            "status": "PASS",
+            "details": "Model loaded successfully"
+        },
+        {
+            "test_name": "Registered model feature structure",
+            "status": "PASS",
+            "details": "['Engine_RPM', 'Lub_Oil_Pressure', 'Fuel_Pressure', 'Coolant_Pressure', 'Lub_Oil_Temperature', 'Coolant_Temperature']"
+        },
+        {
+            "test_name": "Registered scaler requirement",
+            "status": "PASS",
+            "details": "Selected model does not require scaling"
+        },
+        {
+            "test_name": "Local model prediction",
+            "status": "PASS",
+            "details": "Predictions generated: 10"
+        },
+        {
+            "test_name": "Local prediction probability validation",
+            "status": "PASS",
+            "details": "Probability outputs checked"
+        },
+        {
+            "test_name": "FastAPI health endpoint",
+            "status": "PASS",
+            "details": "HTTP status: 200"
+        },
+        {
+            "test_name": "FastAPI model information endpoint",
+            "status": "PASS",
+            "details": "HTTP status: 200"
+        },
+        {
+            "test_name": "FastAPI single prediction",
+            "status": "PASS",
+            "details": "HTTP 200; client response time: 33.40 ms"
+        },
+        {
+            "test_name": "FastAPI batch prediction",
+            "status": "PASS",
+            "details": "HTTP status: 200; records submitted: 3"
+        },
+        {
+            "test_name": "Report check: automated_model_validation_report.json",
+            "status": "PASS",
+            "details": "Report available"
+        },
+        {
+            "test_name": "JSON integrity: automated_model_validation_report.json",
+            "status": "PASS",
+            "details": "Valid JSON structure"
+        },
+        {
+            "test_name": "Report check: deployment_quality_decision.json",
+            "status": "PASS",
+            "details": "Report available"
+        },
+        {
+            "test_name": "JSON integrity: deployment_quality_decision.json",
+            "status": "PASS",
+            "details": "Valid JSON structure"
+        },
+        {
+            "test_name": "Report check: automated_monitoring_report.json",
+            "status": "PASS",
+            "details": "Report available"
+        },
+        {
+            "test_name": "JSON integrity: automated_monitoring_report.json",
+            "status": "PASS",
+            "details": "Valid JSON structure"
+        },
+        {
+            "test_name": "Report check: feature_drift_monitoring.csv",
+            "status": "PASS",
+            "details": "Report available"
+        },
+        {
+            "test_name": "Report check: api_performance_summary.csv",
+            "status": "PASS",
+            "details": "Report available"
+        },
+        {
+            "test_name": "Report check: api_performance_report.json",
+            "status": "PASS",
+            "details": "Report available"
+        },
+        {
+            "test_name": "JSON integrity: api_performance_report.json",
+            "status": "PASS",
+            "details": "Valid JSON structure"
+        },
+        {
+            "test_name": "Report check: fastapi_test_report.json",
+            "status": "PASS",
+            "details": "Report available"
+        },
+        {
+            "test_name": "JSON integrity: fastapi_test_report.json",
+            "status": "PASS",
+            "details": "Valid JSON structure"
+        },
+        {
+            "test_name": "Dashboard application file",
+            "status": "PASS",
+            "details": "/content/drive/MyDrive/PURIDH_AI/dashboard/app.py"
+        },
+        {
+            "test_name": "Streamlit dashboard health",
+            "status": "PASS",
+            "details": "HTTP status: 200"
+        }
+    ]
+}

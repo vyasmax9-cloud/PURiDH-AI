@@ -1,0 +1,122 @@
+{
+    "project": "PURIDH AI",
+    "audit_date_utc": "2026-12-01T11:25:06.246385+00:00",
+    "model_comparison_files": [
+        {
+            "file": "reports/results/baseline_model_comparison.csv",
+            "status": "READ_SUCCESSFULLY",
+            "rows": 3,
+            "columns": [
+                "Model",
+                "Accuracy",
+                "Precision",
+                "Recall",
+                "F1_Score",
+                "Balanced_Accuracy",
+                "ROC_AUC",
+                "Training_Time_Seconds"
+            ]
+        }
+    ],
+    "model_validation_metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "balanced_accuracy": 1.0,
+        "roc_auc": 1.0
+    },
+    "hpc_pipeline_verification": {
+        "baseline_time_seconds": 0.0197562901999845,
+        "results": [
+            {
+                "Pipeline": "Baseline_CSV",
+                "Reported_Time_Seconds": 0.0197562901999845,
+                "Calculated_Speedup": 1.0,
+                "Reported_Speedup": 1.0,
+                "Calculated_Improvement_Percent": 0.0,
+                "Reported_Improvement_Percent": 0.0,
+                "Speedup_Matches": "True"
+            },
+            {
+                "Pipeline": "Cached_Parquet",
+                "Reported_Time_Seconds": 0.00964703799998,
+                "Calculated_Speedup": 2.047912550984609,
+                "Reported_Speedup": 2.047912550984597,
+                "Calculated_Improvement_Percent": 51.16978996397022,
+                "Reported_Improvement_Percent": 51.16978996396993,
+                "Speedup_Matches": "True"
+            },
+            {
+                "Pipeline": "Parallel_Parquet",
+                "Reported_Time_Seconds": 0.0146214449999888,
+                "Calculated_Speedup": 1.3511858916816795,
+                "Reported_Speedup": 1.3511858916816748,
+                "Calculated_Improvement_Percent": 25.990938318975136,
+                "Reported_Improvement_Percent": 25.99093831897488,
+                "Speedup_Matches": "True"
+            }
+        ]
+    },
+    "hpc_scaling_verification": {
+        "baseline_time_seconds": 0.017263966000011,
+        "results": [
+            {
+                "Workers": 1,
+                "Execution_Time_Seconds": 0.017263966000011,
+                "Calculated_Speedup": 1.0,
+                "Reported_Speedup": 1.0,
+                "Calculated_Efficiency_Percent": 100.0,
+                "Reported_Efficiency_Percent": 100.0
+            },
+            {
+                "Workers": 2,
+                "Execution_Time_Seconds": 0.0173372253332975,
+                "Calculated_Speedup": 0.9957744488014586,
+                "Reported_Speedup": 0.9957744488014564,
+                "Calculated_Efficiency_Percent": 49.78872244007293,
+                "Reported_Efficiency_Percent": 49.78872244007282
+            }
+        ]
+    },
+    "hpc_model_benchmark_audit": {
+        "assumption": "Reported prediction time is interpreted as total elapsed time across all samples for this check.",
+        "results": [
+            {
+                "Model": "Logistic_Regression",
+                "Samples": 3907,
+                "Reported_Time_Seconds": 0.0012387102000047,
+                "Reported_Latency_ms": 0.0003170489378051,
+                "Expected_Throughput_if_Total_Time": 3154087.2110241572,
+                "Reported_Throughput": 3154087.211023931,
+                "Expected_Average_Latency_ms": 0.0003170489378051446,
+                "Throughput_Consistent": "True",
+                "Latency_Consistent": "True"
+            },
+            {
+                "Model": "Random_Forest",
+                "Samples": 3907,
+                "Reported_Time_Seconds": 0.2141567312999996,
+                "Reported_Latency_ms": 0.0548135990017915,
+                "Expected_Throughput_if_Total_Time": 18243.64789415334,
+                "Reported_Throughput": 18243.64789415334,
+                "Expected_Average_Latency_ms": 0.05481359900179155,
+                "Throughput_Consistent": "True",
+                "Latency_Consistent": "True"
+            },
+            {
+                "Model": "XGBoost",
+                "Samples": 3907,
+                "Reported_Time_Seconds": 0.0363852378000046,
+                "Reported_Latency_ms": 0.0093128328129011,
+                "Expected_Throughput_if_Total_Time": 107378.71280312221,
+                "Reported_Throughput": 107378.71280312196,
+                "Expected_Average_Latency_ms": 0.0093128328129011,
+                "Throughput_Consistent": "True",
+                "Latency_Consistent": "True"
+            }
+        ]
+    },
+    "original_dataset_modified": false,
+    "model_retrained": false
+}

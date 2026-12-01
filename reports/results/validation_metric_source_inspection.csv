@@ -1,0 +1,13 @@
+path,key,value,python_type,is_boolean
+root.metrics.accuracy,accuracy,0.6624008190427438,float,False
+root.metrics.precision,precision,0.6954887218045113,float,False
+root.metrics.recall,recall,0.8262281770198945,float,False
+root.metrics.f1_score,f1_score,0.7552421599554648,float,False
+root.metrics.balanced_accuracy,balanced_accuracy,0.6045960829697811,float,False
+root.metrics.roc_auc,roc_auc,0.693816686404774,float,False
+root.performance_checks.accuracy,accuracy,True,bool,True
+root.performance_checks.precision,precision,True,bool,True
+root.performance_checks.recall,recall,True,bool,True
+root.performance_checks.f1_score,f1_score,True,bool,True
+root.performance_checks.balanced_accuracy,balanced_accuracy,True,bool,True
+root.performance_checks.roc_auc,roc_auc,True,bool,True

@@ -1,0 +1,10 @@
+Category,Score,Maximum,Checks_Passed,Total_Checks
+Data Science,15.0,15,3,3
+Machine Learning,13.33,20,2,3
+HPC Optimization,15.0,15,3,3
+MLOps,15.0,15,3,3
+API Development,10.0,10,2,2
+Monitoring,10.0,10,2,2
+Dashboard,5.0,5,1,1
+Documentation,10.0,10,4,4
+TOTAL,93.33,100,,

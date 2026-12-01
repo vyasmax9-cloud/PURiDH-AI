@@ -1,0 +1,17 @@
+{
+    "project": "PURIDH AI",
+    "selected_model": "XGBoost",
+    "selection_metric": "Validation F1-score",
+    "validation_f1_score": 0.7552421599554648,
+    "requires_scaling": false,
+    "features": [
+        "Engine_RPM",
+        "Lub_Oil_Pressure",
+        "Fuel_Pressure",
+        "Coolant_Pressure",
+        "Lub_Oil_Temperature",
+        "Coolant_Temperature"
+    ],
+    "target": "Engine_Condition",
+    "random_state": 42
+}

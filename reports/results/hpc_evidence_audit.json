@@ -1,0 +1,352 @@
+{
+    "audit_date_utc": "2026-12-01T11:25:05.291446+00:00",
+    "total_files_found": 11,
+    "files": [
+        {
+            "file": "data/benchmark/train_hpc_optimized.npy",
+            "type": ".npy",
+            "read_status": "FILE_FOUND"
+        },
+        {
+            "file": "reports/results/hpc_evidence_audit.json",
+            "type": ".json",
+            "read_status": "SUCCESS",
+            "top_level_keys": [
+                "audit_date_utc",
+                "total_files_found",
+                "files"
+            ],
+            "numeric_metrics": {}
+        },
+        {
+            "file": "reports/results/hpc_hardware_report.json",
+            "type": ".json",
+            "read_status": "SUCCESS",
+            "top_level_keys": [
+                "hardware",
+                "memory"
+            ],
+            "numeric_metrics": {}
+        },
+        {
+            "file": "reports/results/hpc_model_benchmark.csv",
+            "type": ".csv",
+            "read_status": "SUCCESS",
+            "rows": 3,
+            "columns": [
+                "Model",
+                "Samples",
+                "Average_Prediction_Time_Seconds",
+                "Average_Latency_ms",
+                "Throughput_Samples_Per_Second",
+                "Model_Size_MB",
+                "CPU_Cores_Used_Estimate"
+            ],
+            "numeric_summary": {
+                "Samples": {
+                    "minimum": 3907.0,
+                    "maximum": 3907.0,
+                    "mean": 3907.0
+                },
+                "Average_Prediction_Time_Seconds": {
+                    "minimum": 0.0012387102000047,
+                    "maximum": 0.2141567312999996,
+                    "mean": 0.08392689310000297
+                },
+                "Average_Latency_ms": {
+                    "minimum": 0.0003170489378051,
+                    "maximum": 0.0548135990017915,
+                    "mean": 0.021481160250832566
+                },
+                "Throughput_Samples_Per_Second": {
+                    "minimum": 18243.64789415334,
+                    "maximum": 3154087.211023931,
+                    "mean": 1093236.523907069
+                },
+                "Model_Size_MB": {
+                    "minimum": 0.0014019012451171,
+                    "maximum": 107.65070343017578,
+                    "mean": 36.11873086293539
+                },
+                "CPU_Cores_Used_Estimate": {
+                    "minimum": 1.0414067662516535,
+                    "maximum": 2.0754496513391305,
+                    "mean": 1.6224119514700426
+                }
+            }
+        },
+        {
+            "file": "reports/results/hpc_model_timing_audit.csv",
+            "type": ".csv",
+            "read_status": "SUCCESS",
+            "rows": 3,
+            "columns": [
+                "Model",
+                "Samples",
+                "Reported_Time_Seconds",
+                "Reported_Latency_ms",
+                "Expected_Throughput_if_Total_Time",
+                "Reported_Throughput",
+                "Expected_Average_Latency_ms",
+                "Throughput_Consistent",
+                "Latency_Consistent"
+            ],
+            "numeric_summary": {
+                "Samples": {
+                    "minimum": 3907.0,
+                    "maximum": 3907.0,
+                    "mean": 3907.0
+                },
+                "Reported_Time_Seconds": {
+                    "minimum": 0.0009850153999991,
+                    "maximum": 0.2154238766999981,
+                    "mean": 0.08059154219999977
+                },
+                "Reported_Latency_ms": {
+                    "minimum": 0.0002521155362168,
+                    "maximum": 0.0551379259534164,
+                    "mean": 0.0206274743281289
+                },
+                "Expected_Throughput_if_Total_Time": {
+                    "minimum": 18136.33688080424,
+                    "maximum": 3966435.4486270673,
+                    "mean": 1379532.823533828
+                },
+                "Reported_Throughput": {
+                    "minimum": 18136.336880804232,
+                    "maximum": 3966435.44862684,
+                    "mean": 1379532.823533752
+                },
+                "Expected_Average_Latency_ms": {
+                    "minimum": 0.0002521155362168,
+                    "maximum": 0.0551379259534164,
+                    "mean": 0.0206274743281289
+                }
+            }
+        },
+        {
+            "file": "reports/results/hpc_pipeline_comparison.csv",
+            "type": ".csv",
+            "read_status": "SUCCESS",
+            "rows": 3,
+            "columns": [
+                "Pipeline",
+                "Average_Time_Seconds",
+                "Std_Deviation_Seconds",
+                "Throughput_Records_Per_Second",
+                "Records_Processed",
+                "Speedup_vs_Baseline",
+                "Time_Improvement_Percent"
+            ],
+            "numeric_summary": {
+                "Average_Time_Seconds": {
+                    "minimum": 0.00964703799998,
+                    "maximum": 0.0197562901999845,
+                    "mean": 0.014674924399984433
+                },
+                "Std_Deviation_Seconds": {
+                    "minimum": 0.0009104141730915,
+                    "maximum": 0.004587242611532,
+                    "mean": 0.0026384108949226
+                },
+                "Throughput_Records_Per_Second": {
+                    "minimum": 593279.400198788,
+                    "maximum": 1214984.3299077116,
+                    "mean": 869964.8284934893
+                },
+                "Records_Processed": {
+                    "minimum": 11721.0,
+                    "maximum": 11721.0,
+                    "mean": 11721.0
+                },
+                "Speedup_vs_Baseline": {
+                    "minimum": 1.0,
+                    "maximum": 2.047912550984597,
+                    "mean": 1.466366147555424
+                },
+                "Time_Improvement_Percent": {
+                    "minimum": 0.0,
+                    "maximum": 51.16978996396993,
+                    "mean": 25.720242760981606
+                }
+            }
+        },
+        {
+            "file": "reports/results/hpc_pipeline_experiment.json",
+            "type": ".json",
+            "read_status": "SUCCESS",
+            "top_level_keys": [
+                "project",
+                "experiment",
+                "dataset",
+                "records_processed",
+                "features_processed",
+                "benchmark_repetitions",
+                "parallel_workers",
+                "methods",
+                "output_equivalence_verified",
+                "original_csv_modified"
+            ],
+            "numeric_metrics": {}
+        },
+        {
+            "file": "reports/results/hpc_pipeline_verified_results.csv",
+            "type": ".csv",
+            "read_status": "SUCCESS",
+            "rows": 3,
+            "columns": [
+                "Pipeline",
+                "Reported_Time_Seconds",
+                "Calculated_Speedup",
+                "Reported_Speedup",
+                "Calculated_Improvement_Percent",
+                "Reported_Improvement_Percent",
+                "Speedup_Matches"
+            ],
+            "numeric_summary": {
+                "Reported_Time_Seconds": {
+                    "minimum": 0.009456689600006,
+                    "maximum": 0.0166565054000216,
+                    "mean": 0.013308405333339102
+                },
+                "Calculated_Speedup": {
+                    "minimum": 1.0,
+                    "maximum": 1.7613463172155963,
+                    "mean": 1.32242966040689
+                },
+                "Reported_Speedup": {
+                    "minimum": 1.0,
+                    "maximum": 1.7613463172155923,
+                    "mean": 1.3224296604068881
+                },
+                "Calculated_Improvement_Percent": {
+                    "minimum": 0.0,
+                    "maximum": 43.225248196457,
+                    "mean": 20.100855409191407
+                },
+                "Reported_Improvement_Percent": {
+                    "minimum": 0.0,
+                    "maximum": 43.22524819645688,
+                    "mean": 20.100855409191333
+                }
+            }
+        },
+        {
+            "file": "reports/results/hpc_resource_profile.json",
+            "type": ".json",
+            "read_status": "SUCCESS",
+            "top_level_keys": [
+                "project",
+                "experiment",
+                "dataset_records",
+                "logical_cpu_cores",
+                "physical_cpu_cores",
+                "total_ram_gb",
+                "worker_configurations",
+                "repetitions_per_configuration",
+                "best_measured_worker_count",
+                "best_execution_time_seconds",
+                "scaling_results_file"
+            ],
+            "numeric_metrics": {}
+        },
+        {
+            "file": "reports/results/hpc_scaling_results.csv",
+            "type": ".csv",
+            "read_status": "SUCCESS",
+            "rows": 2,
+            "columns": [
+                "Workers",
+                "Average_Time_Seconds",
+                "Average_CPU_Percent",
+                "Average_Memory_Change_MB",
+                "Throughput_Records_Per_Second",
+                "Speedup",
+                "Scaling_Efficiency_Percent"
+            ],
+            "numeric_summary": {
+                "Workers": {
+                    "minimum": 1.0,
+                    "maximum": 2.0,
+                    "mean": 1.5
+                },
+                "Average_Time_Seconds": {
+                    "minimum": 0.017263966000011,
+                    "maximum": 0.0173372253332975,
+                    "mean": 0.017300595666654248
+                },
+                "Average_CPU_Percent": {
+                    "minimum": 106.26666666666664,
+                    "maximum": 107.43333333333334,
+                    "mean": 106.85
+                },
+                "Average_Memory_Change_MB": {
+                    "minimum": 0.1484375,
+                    "maximum": 0.81640625,
+                    "mean": 0.482421875
+                },
+                "Throughput_Records_Per_Second": {
+                    "minimum": 676059.7370496675,
+                    "maximum": 678928.5845438122,
+                    "mean": 677494.1607967399
+                },
+                "Speedup": {
+                    "minimum": 0.9957744488014564,
+                    "maximum": 1.0,
+                    "mean": 0.9978872244007282
+                },
+                "Scaling_Efficiency_Percent": {
+                    "minimum": 49.78872244007282,
+                    "maximum": 100.0,
+                    "mean": 74.89436122003642
+                }
+            }
+        },
+        {
+            "file": "reports/results/hpc_scaling_verified_results.csv",
+            "type": ".csv",
+            "read_status": "SUCCESS",
+            "rows": 2,
+            "columns": [
+                "Workers",
+                "Execution_Time_Seconds",
+                "Calculated_Speedup",
+                "Reported_Speedup",
+                "Calculated_Efficiency_Percent",
+                "Reported_Efficiency_Percent"
+            ],
+            "numeric_summary": {
+                "Workers": {
+                    "minimum": 1.0,
+                    "maximum": 2.0,
+                    "mean": 1.5
+                },
+                "Execution_Time_Seconds": {
+                    "minimum": 0.0168466643333241,
+                    "maximum": 0.0176470046666471,
+                    "mean": 0.017246834499985597
+                },
+                "Calculated_Speedup": {
+                    "minimum": 0.954647241929071,
+                    "maximum": 1.0,
+                    "mean": 0.9773236209645355
+                },
+                "Reported_Speedup": {
+                    "minimum": 0.954647241929076,
+                    "maximum": 1.0,
+                    "mean": 0.977323620964538
+                },
+                "Calculated_Efficiency_Percent": {
+                    "minimum": 47.73236209645355,
+                    "maximum": 100.0,
+                    "mean": 73.86618104822678
+                },
+                "Reported_Efficiency_Percent": {
+                    "minimum": 47.7323620964538,
+                    "maximum": 100.0,
+                    "mean": 73.8661810482269
+                }
+            }
+        }
+    ]
+}

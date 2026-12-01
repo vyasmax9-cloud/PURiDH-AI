@@ -1,0 +1,79 @@
+{
+    "project": "PURIDH AI",
+    "test_date_utc": "2026-12-01T11:23:52.123656+00:00",
+    "api_base_url": "http://127.0.0.1:8000",
+    "test_type": "API load and performance benchmarking",
+    "results": [
+        {
+            "test_name": "Single prediction - concurrency 1",
+            "endpoint": "/predict",
+            "total_requests": 30,
+            "concurrency": 1,
+            "successful_requests": 30,
+            "failed_requests": 0,
+            "success_rate_percent": 100.0,
+            "total_time_seconds": 0.8373,
+            "throughput_requests_per_second": 35.83,
+            "average_latency_ms": 26.43,
+            "p50_latency_ms": 23.414,
+            "p95_latency_ms": 44.788,
+            "p99_latency_ms": 47.51,
+            "maximum_latency_ms": 48.472
+        },
+        {
+            "test_name": "Single prediction - concurrency 5",
+            "endpoint": "/predict",
+            "total_requests": 30,
+            "concurrency": 5,
+            "successful_requests": 30,
+            "failed_requests": 0,
+            "success_rate_percent": 100.0,
+            "total_time_seconds": 0.4903,
+            "throughput_requests_per_second": 61.19,
+            "average_latency_ms": 72.169,
+            "p50_latency_ms": 71.621,
+            "p95_latency_ms": 99.794,
+            "p99_latency_ms": 116.111,
+            "maximum_latency_ms": 120.989
+        },
+        {
+            "test_name": "Single prediction - concurrency 10",
+            "endpoint": "/predict",
+            "total_requests": 30,
+            "concurrency": 10,
+            "successful_requests": 30,
+            "failed_requests": 0,
+            "success_rate_percent": 100.0,
+            "total_time_seconds": 0.5694,
+            "throughput_requests_per_second": 52.68,
+            "average_latency_ms": 159.004,
+            "p50_latency_ms": 167.501,
+            "p95_latency_ms": 203.69,
+            "p99_latency_ms": 205.86,
+            "maximum_latency_ms": 206.096
+        },
+        {
+            "test_name": "Batch prediction",
+            "endpoint": "/predict/batch",
+            "total_requests": 15,
+            "concurrency": 5,
+            "successful_requests": 15,
+            "failed_requests": 0,
+            "success_rate_percent": 100.0,
+            "total_time_seconds": 0.2857,
+            "throughput_requests_per_second": 52.51,
+            "average_latency_ms": 86.661,
+            "p50_latency_ms": 86.979,
+            "p95_latency_ms": 123.122,
+            "p99_latency_ms": 129.984,
+            "maximum_latency_ms": 131.699
+        }
+    ],
+    "notes": [
+        "Latency is measured from the Colab client.",
+        "Throughput is measured as completed HTTP requests per second.",
+        "Batch throughput counts HTTP requests, not individual records.",
+        "Results depend on the Colab runtime and current system load.",
+        "This is a controlled test, not a production-scale stress test."
+    ]
+}

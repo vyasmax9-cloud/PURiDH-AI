@@ -1,0 +1,9 @@
+category,marks_available,checks_passed,total_checks,marks_awarded,status
+Data science and dataset quality,15,2,2,15.0,PASS
+Machine learning and evaluation,20,2,2,20.0,PASS
+HPC and performance optimisation,15,0,1,0.0,NEEDS IMPROVEMENT
+MLOps and experiment tracking,15,1,1,15.0,PASS
+API and deployment,10,2,2,10.0,PASS
+Monitoring and validation,10,2,2,10.0,PASS
+Dashboard and visualisation,5,1,1,5.0,PASS
+Documentation and reproducibility,10,4,4,10.0,PASS

@@ -1,0 +1,13 @@
+{
+    "hardware": {
+        "logical_cpu_cores": 2,
+        "physical_cpu_cores": 1,
+        "total_ram_gb": 12.67,
+        "available_ram_gb": 10.69
+    },
+    "memory": {
+        "total_ram_gb": 12.67,
+        "available_ram_gb": 10.5,
+        "used_ram_percent": 17.1
+    }
+}

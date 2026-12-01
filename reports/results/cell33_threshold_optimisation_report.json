@@ -1,0 +1,40 @@
+{
+    "experiment": "Validation Threshold Optimisation",
+    "dataset": "Original validation split",
+    "validation_rows": 3907,
+    "optimisation_metric": "F2 score",
+    "reason": "Give greater importance to detecting faulty engines",
+    "default_threshold": 0.5,
+    "default_threshold_metrics": {
+        "threshold": 0.5,
+        "accuracy": 0.6624008190427438,
+        "precision": 0.6954887218045113,
+        "recall_sensitivity": 0.8262281770198945,
+        "specificity": 0.3829639889196676,
+        "f1_score": 0.7552421599554648,
+        "f2_score": 0.7962904992956644,
+        "balanced_accuracy": 0.6045960829697811,
+        "true_negatives": 553.0,
+        "false_positives": 891.0,
+        "false_negatives": 428.0,
+        "true_positives": 2035.0
+    },
+    "recommended_threshold": 0.15,
+    "recommended_threshold_metrics": {
+        "threshold": 0.15,
+        "accuracy": 0.6319426670079344,
+        "precision": 0.6313765701102282,
+        "recall_sensitivity": 1.0,
+        "specificity": 0.004155124653739612,
+        "f1_score": 0.774041483343809,
+        "f2_score": 0.8954409946920672,
+        "balanced_accuracy": 0.5020775623268698,
+        "true_negatives": 6.0,
+        "false_positives": 1438.0,
+        "false_negatives": 0.0,
+        "true_positives": 2463.0
+    },
+    "test_dataset_used_for_tuning": false,
+    "model_retrained": false,
+    "original_dataset_modified": false
+}

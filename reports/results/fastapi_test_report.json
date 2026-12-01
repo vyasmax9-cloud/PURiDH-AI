@@ -1,0 +1,20 @@
+{
+    "project": "PURIDH AI",
+    "api_version": "1.0.0",
+    "health_check": {
+        "status_code": 200,
+        "passed": true
+    },
+    "model_info": {
+        "status_code": 200,
+        "passed": true
+    },
+    "single_prediction": {
+        "status_code": 200,
+        "passed": true
+    },
+    "batch_prediction": {
+        "status_code": 200,
+        "passed": true
+    }
+}

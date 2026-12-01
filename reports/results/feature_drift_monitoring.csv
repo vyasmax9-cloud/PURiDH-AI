@@ -1,0 +1,7 @@
+feature,psi,drift_status
+Engine_RPM,0.003822,LOW
+Lub_Oil_Pressure,0.002486,LOW
+Fuel_Pressure,0.001762,LOW
+Coolant_Pressure,0.002122,LOW
+Lub_Oil_Temperature,0.00477,LOW
+Coolant_Temperature,0.002496,LOW

@@ -1,0 +1,5 @@
+test_name,endpoint,total_requests,concurrency,successful_requests,failed_requests,success_rate_percent,total_time_seconds,throughput_requests_per_second,average_latency_ms,p50_latency_ms,p95_latency_ms,p99_latency_ms,maximum_latency_ms
+Single prediction - concurrency 1,/predict,30,1,30,0,100.0,0.8373,35.83,26.43,23.414,44.788,47.51,48.472
+Single prediction - concurrency 5,/predict,30,5,30,0,100.0,0.4903,61.19,72.169,71.621,99.794,116.111,120.989
+Single prediction - concurrency 10,/predict,30,10,30,0,100.0,0.5694,52.68,159.004,167.501,203.69,205.86,206.096
+Batch prediction,/predict/batch,15,5,15,0,100.0,0.2857,52.51,86.661,86.979,123.122,129.984,131.699

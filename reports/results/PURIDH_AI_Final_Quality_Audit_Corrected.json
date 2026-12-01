@@ -1,0 +1,120 @@
+{
+    "project": "PURIDH AI",
+    "audit_date_utc": "2026-12-01T11:25:07.238182+00:00",
+    "internal_score": 100.0,
+    "maximum_score": 100,
+    "score_type": "Internal evidence-based project audit",
+    "not_an_official_IIT_grade": true,
+    "categories": {
+        "Data Science": {
+            "weight": 15,
+            "checks_passed": 3,
+            "total_checks": 3,
+            "score": 15.0,
+            "checks": {
+                "Original dataset": true,
+                "Processed training data": true,
+                "Data analysis evidence": true
+            }
+        },
+        "Machine Learning": {
+            "weight": 20,
+            "checks_passed": 3,
+            "total_checks": 3,
+            "score": 20.0,
+            "checks": {
+                "Model artifact": true,
+                "Model validation report": true,
+                "Model comparison evidence": true
+            }
+        },
+        "HPC Optimization": {
+            "weight": 15,
+            "checks_passed": 3,
+            "total_checks": 3,
+            "score": 15.0,
+            "checks": {
+                "HPC pipeline comparison": true,
+                "HPC scaling results": true,
+                "HPC resource profiling": true
+            }
+        },
+        "MLOps": {
+            "weight": 15,
+            "checks_passed": 3,
+            "total_checks": 3,
+            "score": 15.0,
+            "checks": {
+                "MLflow database or runs": true,
+                "Model registry package": true,
+                "Model manifest": true
+            }
+        },
+        "API Development": {
+            "weight": 10,
+            "checks_passed": 2,
+            "total_checks": 2,
+            "score": 10.0,
+            "checks": {
+                "FastAPI source": true,
+                "FastAPI test report": true
+            }
+        },
+        "Monitoring": {
+            "weight": 10,
+            "checks_passed": 2,
+            "total_checks": 2,
+            "score": 10.0,
+            "checks": {
+                "Monitoring report": true,
+                "Integration report": true
+            }
+        },
+        "Dashboard": {
+            "weight": 5,
+            "checks_passed": 1,
+            "total_checks": 1,
+            "score": 5.0,
+            "checks": {
+                "Streamlit dashboard source": true
+            }
+        },
+        "Documentation": {
+            "weight": 10,
+            "checks_passed": 4,
+            "total_checks": 4,
+            "score": 10.0,
+            "checks": {
+                "Final Word report": true,
+                "Final presentation": true,
+                "Technical README": true,
+                "Final ZIP package": true
+            }
+        }
+    },
+    "hpc_evidence_files_found": [
+        "data/benchmark/train_hpc_optimized.npy",
+        "reports/results/hpc_evidence_audit.json",
+        "reports/results/hpc_hardware_report.json",
+        "reports/results/hpc_model_benchmark.csv",
+        "reports/results/hpc_model_timing_audit.csv",
+        "reports/results/hpc_pipeline_comparison.csv",
+        "reports/results/hpc_pipeline_experiment.json",
+        "reports/results/hpc_pipeline_verified_results.csv",
+        "reports/results/hpc_resource_profile.json",
+        "reports/results/hpc_scaling_results.csv",
+        "reports/results/hpc_scaling_verified_results.csv"
+    ],
+    "model_manifest": "deployment/model_registry/1.0.0/manifest.json",
+    "hpc_audit_report": "reports/results/hpc_evidence_audit.json",
+    "verified_model_metrics": {
+        "accuracy": 0.6624008190427438,
+        "precision": 0.6954887218045113,
+        "recall": 0.8262281770198945,
+        "f1_score": 0.7552421599554648,
+        "balanced_accuracy": 0.6045960829697811,
+        "roc_auc": 0.693816686404774,
+        "prediction_time_seconds": 0.04549664900002881
+    },
+    "score_explanation": "Evidence-completeness score based on project files and reports. It is not an official IIT grade or a measure of predictive model accuracy."
+}

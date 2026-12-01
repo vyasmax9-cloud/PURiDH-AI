@@ -1,0 +1,51 @@
+{
+    "project": "PURIDH AI",
+    "evaluation": "Held-out test set confusion matrix analysis",
+    "test_samples": 3907,
+    "confusion_matrix": {
+        "true_negative": 559,
+        "false_positive": 885,
+        "false_negative": 451,
+        "true_positive": 2012
+    },
+    "metrics": {
+        "accuracy": 0.6580496544663424,
+        "precision": 0.6945115636865723,
+        "recall_sensitivity": 0.8168899715793747,
+        "specificity": 0.3871191135734072,
+        "f1_score": 0.7507462686567165,
+        "balanced_accuracy": 0.6020045425763909,
+        "roc_auc": 0.6885302757824107,
+        "average_precision": 0.7922462250458959
+    },
+    "classification_report": {
+        "Healthy": {
+            "precision": 0.5534653465346535,
+            "recall": 0.3871191135734072,
+            "f1-score": 0.45558272208638956,
+            "support": 1444.0
+        },
+        "Faulty": {
+            "precision": 0.6945115636865723,
+            "recall": 0.8168899715793747,
+            "f1-score": 0.7507462686567165,
+            "support": 2463.0
+        },
+        "accuracy": 0.6580496544663424,
+        "macro avg": {
+            "precision": 0.623988455110613,
+            "recall": 0.6020045425763909,
+            "f1-score": 0.603164495371553,
+            "support": 3907.0
+        },
+        "weighted avg": {
+            "precision": 0.642381863771709,
+            "recall": 0.6580496544663424,
+            "f1-score": 0.6416558767325925,
+            "support": 3907.0
+        }
+    },
+    "model_class": "XGBClassifier",
+    "test_data_file": "/content/drive/MyDrive/PURIDH_AI/data/processed/test.csv",
+    "original_csv_modified": false
+}
