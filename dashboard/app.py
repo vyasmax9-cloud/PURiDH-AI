@@ -374,6 +374,145 @@ elif page == "API Performance":
         )
 
 # ============================================================
+# LIVE ENGINE PREDICTION
+# ============================================================
+
+elif page == "Live Engine Prediction":
+
+    import requests
+
+    st.header("Live Engine Condition Prediction")
+    st.write(
+        "Enter engine sensor readings to receive a prediction "
+        "from the publicly deployed PURIDH AI XGBoost model."
+    )
+
+    API_URL = "https://puridh-ai.onrender.com/predict"
+
+    with st.form("live_prediction_form"):
+
+        c1, c2 = st.columns(2)
+
+        with c1:
+            engine_rpm = st.number_input(
+                "Engine RPM", min_value=0.0,
+                max_value=10000.0, value=700.0
+            )
+            lub_oil_pressure = st.number_input(
+                "Lubricating Oil Pressure",
+                min_value=0.0, max_value=100.0,
+                value=2.493592
+            )
+            fuel_pressure = st.number_input(
+                "Fuel Pressure", min_value=0.0,
+                max_value=100.0, value=11.790927
+            )
+
+        with c2:
+            coolant_pressure = st.number_input(
+                "Coolant Pressure", min_value=0.0,
+                max_value=100.0, value=3.178981
+            )
+            lub_oil_temperature = st.number_input(
+                "Lubricating Oil Temperature",
+                min_value=-50.0, max_value=300.0,
+                value=84.144163
+            )
+            coolant_temperature = st.number_input(
+                "Coolant Temperature",
+                min_value=-50.0, max_value=300.0,
+                value=81.632187
+            )
+
+        submitted = st.form_submit_button(
+            "Predict Engine Condition",
+            use_container_width=True
+        )
+
+    if submitted:
+
+        payload = {
+            "Engine_RPM": engine_rpm,
+            "Lub_Oil_Pressure": lub_oil_pressure,
+            "Fuel_Pressure": fuel_pressure,
+            "Coolant_Pressure": coolant_pressure,
+            "Lub_Oil_Temperature": lub_oil_temperature,
+            "Coolant_Temperature": coolant_temperature
+        }
+
+        try:
+            with st.spinner(
+                "Connecting to PURIDH AI prediction API..."
+            ):
+                response = requests.post(
+                    API_URL,
+                    json=payload,
+                    timeout=120
+                )
+
+            if response.status_code == 200:
+
+                result = response.json()
+
+                st.success("Prediction completed successfully.")
+
+                condition = result["predicted_condition"]
+
+                if condition == "Faulty":
+                    st.error("Predicted Engine Condition: FAULTY")
+                else:
+                    st.success("Predicted Engine Condition: HEALTHY")
+
+                healthy_probability = (
+                    result["class_probabilities"]["0"] * 100
+                )
+                faulty_probability = (
+                    result["class_probabilities"]["1"] * 100
+                )
+
+                m1, m2 = st.columns(2)
+
+                m1.metric(
+                    "Healthy Class Probability",
+                    f"{healthy_probability:.2f}%"
+                )
+                m2.metric(
+                    "Faulty Class Probability",
+                    f"{faulty_probability:.2f}%"
+                )
+
+                st.write("**Model:**", result["model_name"])
+                st.write("**Model Version:**", result["model_version"])
+                st.write(
+                    "**API Processing Time:**",
+                    f"{result['processing_time_seconds']:.6f} seconds"
+                )
+
+                st.info(
+                    "Probabilities are model outputs and are not "
+                    "calibrated real-world failure risks. This result "
+                    "classifies the supplied sensor readings only."
+                )
+
+            else:
+                st.error(
+                    f"Prediction API returned HTTP "
+                    f"{response.status_code}: {response.text}"
+                )
+
+        except requests.exceptions.Timeout:
+            st.error(
+                "The prediction API timed out. The free hosting "
+                "service may be waking up. Please try again."
+            )
+
+        except requests.exceptions.RequestException as error:
+            st.error(f"Could not connect to the prediction API: {error}")
+
+        except (KeyError, ValueError) as error:
+            st.error(f"Unexpected API response: {error}")
+
+# ============================================================
 # DATA EXPLORER
 # ============================================================
 
