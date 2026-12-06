@@ -103,6 +103,7 @@ page = st.sidebar.radio(
         "Engine Condition Analysis",
         "Model Performance",
         "API Performance",
+        "Live Engine Prediction",
         "Data Explorer"
     ]
 )
