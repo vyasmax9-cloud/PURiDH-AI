@@ -275,16 +275,81 @@ elif page == "Model Performance":
         with open(validation_file, "r") as file:
             report = json.load(file)
 
-        st.subheader("Automated Validation Report")
-        st.json(report)
+        st.subheader("Automated Model Validation")
+
+        metrics = report.get("metrics", {})
+        metric_groups = [
+            ("Accuracy", "accuracy", "{:.2%}"),
+            ("Precision", "precision", "{:.2%}"),
+            ("Recall", "recall", "{:.2%}"),
+            ("F1 Score", "f1_score", "{:.2%}"),
+            ("Balanced Accuracy", "balanced_accuracy", "{:.2%}"),
+            ("ROC-AUC", "roc_auc", "{:.3f}"),
+            ("Prediction Time", "prediction_time_seconds", "{:.4f} sec")
+        ]
+
+        metric_cols = st.columns(4)
+        for index, (label, key, display_format) in enumerate(metric_groups):
+            value = metrics.get(key)
+            if value is not None:
+                metric_cols[index % 4].metric(
+                    label,
+                    display_format.format(value)
+                )
+
+        status_col1, status_col2, status_col3 = st.columns(3)
+        if report.get("technical_validation_passed"):
+            status_col1.success("Technical validation: PASSED")
+        else:
+            status_col1.error("Technical validation: FAILED")
+
+        if report.get("performance_validation_passed"):
+            status_col2.success("Performance validation: PASSED")
+        else:
+            status_col2.error("Performance validation: FAILED")
+
+        if report.get("deployment_ready"):
+            status_col3.success("Deployment status: APPROVED")
+        else:
+            status_col3.warning("Deployment status: NOT APPROVED")
+
+        with st.expander("View validation details"):
+            st.write("**Model:**", report.get("model_name", "Not specified"))
+            st.write("**Validation records:**", report.get("validation_rows", "Not specified"))
+            st.write("**Feature scaling required:**", report.get("requires_scaling", "Not specified"))
+
+            st.markdown("**Input features**")
+            st.write(", ".join(report.get("features", [])))
+
+            checks_left, checks_right = st.columns(2)
+            with checks_left:
+                st.markdown("**Technical checks**")
+                technical_checks = report.get("technical_checks", {})
+                for check_name, passed in technical_checks.items():
+                    label = check_name.replace("_", " ").title()
+                    st.write(("✓ " if passed else "✗ ") + label)
+
+            with checks_right:
+                st.markdown("**Performance thresholds**")
+                thresholds = report.get("quality_thresholds", {})
+                for metric_name, threshold in thresholds.items():
+                    st.write(
+                        metric_name.replace("_", " ").title()
+                        + ": " + f"{threshold:.2f}"
+                    )
 
     else:
         st.warning("Automated model validation report not found.")
 
-    comparison_file = RESULTS / "model_comparison.csv"
-
-    if not comparison_file.exists():
-        comparison_file = RESULTS / "model_comparison_report.csv"
+    comparison_candidates = [
+        RESULTS / "model_comparison.csv",
+        RESULTS / "model_comparison_report.csv",
+        RESULTS / "baseline_model_comparison.csv"
+    ]
+    comparison_file = next(
+        (candidate for candidate in comparison_candidates if candidate.exists()),
+        None
+    )
 
     if comparison_file.exists():
         model_df = pd.read_csv(comparison_file)
